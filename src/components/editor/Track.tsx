@@ -91,7 +91,7 @@ export function TrackComponent({ track, dragOverTrackId, setDragOverTrack, onDro
   const [headerHovered, setHeaderHovered] = useState(false)
 
   const isOver = dragOverTrackId === track.id
-  const rowHeight = track.type === "video" ? 48 : 40
+  const rowHeight = track.type === "video" ? 58 : 50
 
   function isCompatibleDrop(mediaType: MediaType, trackType: TrackType): boolean {
     if (mediaType === "audio") return trackType === "audio"
